@@ -6397,6 +6397,295 @@
           "zxpectre"
         ]
       }
+    },
+    {
+      "period": "2026-11-01/2026-11-30",
+      "label": "Nov 2026",
+      "collected_at": "2026-12-02",
+      "excluded_orgs": [
+        "cardano-foundation",
+        "bloxbean"
+      ],
+      "repos": {
+        "CardanoSolutions/kupo": {
+          "new_contributors": [],
+          "returning_contributors": [
+            "carbolymer"
+          ],
+          "total_external": 1,
+          "new_count": 0,
+          "returning_count": 1
+        },
+        "aiken-lang/aiken": {
+          "new_contributors": [
+            "MicroProofs",
+            "npoxon"
+          ],
+          "returning_contributors": [
+            "Riley-Kilgore",
+            "logicalmechanism",
+            "rvcas"
+          ],
+          "total_external": 5,
+          "new_count": 2,
+          "returning_count": 3
+        },
+        "bloxbean/yaci-store": {
+          "new_contributors": [
+            "kavinduishara"
+          ],
+          "returning_contributors": [
+            "jtranq"
+          ],
+          "total_external": 2,
+          "new_count": 1,
+          "returning_count": 1
+        },
+        "cardano-foundation/CIPs": {
+          "new_contributors": [
+            "Robariano",
+            "hjeljeli32",
+            "mezuny",
+            "scasplte2"
+          ],
+          "returning_contributors": [
+            "Cerkoryn",
+            "Crypto2099",
+            "Emmanuel-Tyty",
+            "Ryun1",
+            "Unisay",
+            "angerman",
+            "giorgospanagiotakos-iog",
+            "gitmachtl",
+            "keyan-m",
+            "kwxm",
+            "nhenin",
+            "perturbing",
+            "quantova-inc",
+            "rphair",
+            "wolf31o2",
+            "yHSJ"
+          ],
+          "total_external": 20,
+          "new_count": 4,
+          "returning_count": 16
+        },
+        "cardano-foundation/cardano-ibc-incubator": {
+          "new_contributors": [],
+          "returning_contributors": [
+            "jtranq"
+          ],
+          "total_external": 1,
+          "new_count": 0,
+          "returning_count": 1
+        },
+        "cardano-foundation/cardano-ignite": {
+          "new_contributors": [],
+          "returning_contributors": [
+            "karknu"
+          ],
+          "total_external": 1,
+          "new_count": 0,
+          "returning_count": 1
+        },
+        "cardano-foundation/cardano-org": {
+          "new_contributors": [
+            "Prashanthsoordelu",
+            "UvRoxx",
+            "coinceylon-dev",
+            "marcollilorenzo",
+            "prashakar"
+          ],
+          "returning_contributors": [
+            "ThirdEye707",
+            "cletus-VIA",
+            "lodl",
+            "logicalmechanism",
+            "profd2004",
+            "theeldermillenial",
+            "wutzebaer",
+            "zxpectre"
+          ],
+          "total_external": 13,
+          "new_count": 5,
+          "returning_count": 8
+        },
+        "cardano-foundation/cardano-token-registry": {
+          "new_contributors": [
+            "QSNEK",
+            "Wolfoeden",
+            "beastives"
+          ],
+          "returning_contributors": [
+            "vorujack"
+          ],
+          "total_external": 4,
+          "new_count": 3,
+          "returning_count": 1
+        },
+        "cardano-foundation/cardano-wallet": {
+          "new_contributors": [
+            "ftkbountyhunter"
+          ],
+          "returning_contributors": [],
+          "total_external": 1,
+          "new_count": 1,
+          "returning_count": 0
+        },
+        "cardano-foundation/cf-explorer-landing": {
+          "new_contributors": [
+            "prashakar"
+          ],
+          "returning_contributors": [],
+          "total_external": 1,
+          "new_count": 1,
+          "returning_count": 0
+        },
+        "cardano-foundation/developer-portal": {
+          "new_contributors": [
+            "1uba",
+            "ardey26"
+          ],
+          "returning_contributors": [
+            "nau",
+            "weqanhet",
+            "zxpectre"
+          ],
+          "total_external": 5,
+          "new_count": 2,
+          "returning_count": 3
+        },
+        "cardano-foundation/hermes-relayer": {
+          "new_contributors": [],
+          "returning_contributors": [
+            "jtranq"
+          ],
+          "total_external": 1,
+          "new_count": 0,
+          "returning_count": 1
+        },
+        "cardano-foundation/ledgerjs-hw-app-cardano": {
+          "new_contributors": [],
+          "returning_contributors": [
+            "carmenmmartnz"
+          ],
+          "total_external": 1,
+          "new_count": 0,
+          "returning_count": 1
+        },
+        "cardano-foundation/metadata-registry-testnet": {
+          "new_contributors": [
+            "Xzerv55"
+          ],
+          "returning_contributors": [
+            "BTCnADA",
+            "SLFMR1",
+            "cryptotrippers",
+            "xenberg"
+          ],
+          "total_external": 5,
+          "new_count": 1,
+          "returning_count": 4
+        },
+        "cardano-foundation/tx-leaderboard-script": {
+          "new_contributors": [],
+          "returning_contributors": [
+            "Maetti79",
+            "theeldermillenial"
+          ],
+          "total_external": 2,
+          "new_count": 0,
+          "returning_count": 2
+        },
+        "pragma-org/amaru": {
+          "new_contributors": [],
+          "returning_contributors": [
+            "AndrewWestberg",
+            "arwlf",
+            "bomanaps",
+            "etorreborre",
+            "hadelive",
+            "jeluard",
+            "rkuhn",
+            "yHSJ"
+          ],
+          "total_external": 8,
+          "new_count": 0,
+          "returning_count": 8
+        }
+      },
+      "summary": {
+        "total_external": 64,
+        "total_new": 19,
+        "total_returning": 45,
+        "repos_with_activity": 16,
+        "all_contributors": [
+          "1uba",
+          "AndrewWestberg",
+          "BTCnADA",
+          "Cerkoryn",
+          "Crypto2099",
+          "Emmanuel-Tyty",
+          "Maetti79",
+          "MicroProofs",
+          "Prashanthsoordelu",
+          "QSNEK",
+          "Riley-Kilgore",
+          "Robariano",
+          "Ryun1",
+          "SLFMR1",
+          "ThirdEye707",
+          "Unisay",
+          "UvRoxx",
+          "Wolfoeden",
+          "Xzerv55",
+          "angerman",
+          "ardey26",
+          "arwlf",
+          "beastives",
+          "bomanaps",
+          "carbolymer",
+          "carmenmmartnz",
+          "cletus-VIA",
+          "coinceylon-dev",
+          "cryptotrippers",
+          "etorreborre",
+          "ftkbountyhunter",
+          "giorgospanagiotakos-iog",
+          "gitmachtl",
+          "hadelive",
+          "hjeljeli32",
+          "jeluard",
+          "jtranq",
+          "karknu",
+          "kavinduishara",
+          "keyan-m",
+          "kwxm",
+          "lodl",
+          "logicalmechanism",
+          "marcollilorenzo",
+          "mezuny",
+          "nau",
+          "nhenin",
+          "npoxon",
+          "perturbing",
+          "prashakar",
+          "profd2004",
+          "quantova-inc",
+          "rkuhn",
+          "rphair",
+          "rvcas",
+          "scasplte2",
+          "theeldermillenial",
+          "vorujack",
+          "weqanhet",
+          "wolf31o2",
+          "wutzebaer",
+          "xenberg",
+          "yHSJ",
+          "zxpectre"
+        ]
+      }
     }
   ],
   "all_time_contributors": {
@@ -6472,7 +6761,8 @@
         "cardano-foundation/cardano-graphql",
         "cardano-foundation/cardano-haskell-packages",
         "cardano-foundation/cardano-wallet",
-        "cardano-foundation/catalyst-daedalus"
+        "cardano-foundation/catalyst-daedalus",
+        "cardano-foundation/CIPs"
       ]
     },
     "domMayhew": {
@@ -6752,7 +7042,8 @@
         "aiken-lang/aiken",
         "aiken-lang/stdlib",
         "cardano-foundation/cardano-token-registry",
-        "cardano-foundation/catalyst-pallas"
+        "cardano-foundation/catalyst-pallas",
+        "cardano-foundation/cardano-org"
       ]
     },
     "minatofr": {
@@ -8544,7 +8835,8 @@
       "first_seen": "Jan 2018",
       "repos": [
         "cardano-foundation/CIPs",
-        "cardano-foundation/cardano-token-registry"
+        "cardano-foundation/cardano-token-registry",
+        "cardano-foundation/tx-leaderboard-script"
       ]
     },
     "emir-olgun": {
@@ -9052,7 +9344,8 @@
     "Emmanuel-Tyty": {
       "first_seen": "Jan 2018",
       "repos": [
-        "cardano-foundation/cardano-ambassador-tool"
+        "cardano-foundation/cardano-ambassador-tool",
+        "cardano-foundation/CIPs"
       ]
     },
     "invalid-email-address": {
@@ -9562,7 +9855,8 @@
       "repos": [
         "cardano-foundation/cardano-haskell-packages",
         "cardano-foundation/developer-portal",
-        "CardanoSolutions/ogmios"
+        "CardanoSolutions/ogmios",
+        "CardanoSolutions/kupo"
       ]
     },
     "effectfully": {
@@ -14642,7 +14936,8 @@
     "wutzebaer": {
       "first_seen": "Jan 2018",
       "repos": [
-        "cardano-foundation/cardano-token-registry"
+        "cardano-foundation/cardano-token-registry",
+        "cardano-foundation/cardano-org"
       ]
     },
     "blueshiftfi": {
@@ -14708,7 +15003,8 @@
     "SLFMR1": {
       "first_seen": "Jan 2018",
       "repos": [
-        "cardano-foundation/cardano-token-registry"
+        "cardano-foundation/cardano-token-registry",
+        "cardano-foundation/metadata-registry-testnet"
       ]
     },
     "fd3592": {
@@ -16166,7 +16462,9 @@
     "theeldermillenial": {
       "first_seen": "Jan 2018",
       "repos": [
-        "cardano-foundation/cardano-token-registry"
+        "cardano-foundation/cardano-token-registry",
+        "cardano-foundation/cardano-org",
+        "cardano-foundation/tx-leaderboard-script"
       ]
     },
     "tkan-komainu": {
@@ -27008,7 +27306,8 @@
       "repos": [
         "aiken-lang/aiken",
         "cardano-foundation/cardano-ibc-incubator",
-        "cardano-foundation/hermes-relayer"
+        "cardano-foundation/hermes-relayer",
+        "bloxbean/yaci-store"
       ]
     },
     "jefdaj": {
@@ -27075,7 +27374,8 @@
     "cletus-VIA": {
       "first_seen": "Sep 2026",
       "repos": [
-        "cardano-foundation/developer-portal"
+        "cardano-foundation/developer-portal",
+        "cardano-foundation/cardano-org"
       ]
     },
     "girginomer10": {
@@ -27186,7 +27486,8 @@
     "zxpectre": {
       "first_seen": "Oct 2026",
       "repos": [
-        "cardano-foundation/developer-portal"
+        "cardano-foundation/developer-portal",
+        "cardano-foundation/cardano-org"
       ]
     },
     "Adisaok": {
@@ -27212,6 +27513,121 @@
       "repos": [
         "cardano-foundation/metadata-registry-testnet"
       ]
+    },
+    "npoxon": {
+      "first_seen": "Nov 2026",
+      "repos": [
+        "aiken-lang/aiken"
+      ]
+    },
+    "MicroProofs": {
+      "first_seen": "Nov 2026",
+      "repos": [
+        "aiken-lang/aiken"
+      ]
+    },
+    "kavinduishara": {
+      "first_seen": "Nov 2026",
+      "repos": [
+        "bloxbean/yaci-store"
+      ]
+    },
+    "scasplte2": {
+      "first_seen": "Nov 2026",
+      "repos": [
+        "cardano-foundation/CIPs"
+      ]
+    },
+    "hjeljeli32": {
+      "first_seen": "Nov 2026",
+      "repos": [
+        "cardano-foundation/CIPs"
+      ]
+    },
+    "mezuny": {
+      "first_seen": "Nov 2026",
+      "repos": [
+        "cardano-foundation/CIPs"
+      ]
+    },
+    "Robariano": {
+      "first_seen": "Nov 2026",
+      "repos": [
+        "cardano-foundation/CIPs"
+      ]
+    },
+    "prashakar": {
+      "first_seen": "Nov 2026",
+      "repos": [
+        "cardano-foundation/cardano-org",
+        "cardano-foundation/cf-explorer-landing"
+      ]
+    },
+    "marcollilorenzo": {
+      "first_seen": "Nov 2026",
+      "repos": [
+        "cardano-foundation/cardano-org"
+      ]
+    },
+    "coinceylon-dev": {
+      "first_seen": "Nov 2026",
+      "repos": [
+        "cardano-foundation/cardano-org"
+      ]
+    },
+    "UvRoxx": {
+      "first_seen": "Nov 2026",
+      "repos": [
+        "cardano-foundation/cardano-org"
+      ]
+    },
+    "Prashanthsoordelu": {
+      "first_seen": "Nov 2026",
+      "repos": [
+        "cardano-foundation/cardano-org"
+      ]
+    },
+    "beastives": {
+      "first_seen": "Nov 2026",
+      "repos": [
+        "cardano-foundation/cardano-token-registry"
+      ]
+    },
+    "QSNEK": {
+      "first_seen": "Nov 2026",
+      "repos": [
+        "cardano-foundation/cardano-token-registry"
+      ]
+    },
+    "Wolfoeden": {
+      "first_seen": "Nov 2026",
+      "repos": [
+        "cardano-foundation/cardano-token-registry"
+      ]
+    },
+    "ftkbountyhunter": {
+      "first_seen": "Nov 2026",
+      "repos": [
+        "cardano-foundation/cardano-wallet"
+      ]
+    },
+    "1uba": {
+      "first_seen": "Nov 2026",
+      "repos": [
+        "cardano-foundation/developer-portal"
+      ]
+    },
+    "ardey26": {
+      "first_seen": "Nov 2026",
+      "repos": [
+        "cardano-foundation/developer-portal"
+      ]
+    },
+    "Xzerv55": {
+      "first_seen": "Nov 2026",
+      "repos": [
+        "cardano-foundation/metadata-registry-testnet"
+      ]
     }
   },
   "tracked_repos": [
@@ -27224,6 +27640,7 @@
     "aiken-lang/stdlib",
     "bloxbean/.github",
     "bloxbean/BeanPulse",
+    "bloxbean/adoption_signs_report",
     "bloxbean/aiken-java-binding",
     "bloxbean/aiken-jna-wrapper",
     "bloxbean/aion-faucet",
@@ -27262,6 +27679,8 @@
     "bloxbean/intelliada",
     "bloxbean/intelliada-docs",
     "bloxbean/jadex",
+    "bloxbean/joust",
+    "bloxbean/joust-examples",
     "bloxbean/julc",
     "bloxbean/julc-examples",
     "bloxbean/julc-helloworld",
@@ -27283,6 +27702,9 @@
     "bloxbean/yaci-cli",
     "bloxbean/yaci-dataprover",
     "bloxbean/yaci-devkit",
+    "bloxbean/yaci-lens",
+    "bloxbean/yaci-lens-publisher",
+    "bloxbean/yaci-lens-skill",
     "bloxbean/yaci-store",
     "bloxbean/yaci-store-native-builds",
     "bloxbean/yaci-store-plugins",
@@ -27294,6 +27716,7 @@
     "bloxbean/yano-x",
     "bloxbean/yano-x-demo-client",
     "bloxbean/yano-x-examples",
+    "bloxbean/yano-x-executors",
     "bloxbean/yano-x-privacy",
     "bloxbean/yano-x-products",
     "bloxbean/zeroj",
@@ -27302,6 +27725,7 @@
     "cardano-foundation/CIPs",
     "cardano-foundation/Governance",
     "cardano-foundation/Parameters-Landscape",
+    "cardano-foundation/Tessera",
     "cardano-foundation/aiken-lucid-yaci-dev-kit-starter-kit",
     "cardano-foundation/ambassadors-guild",
     "cardano-foundation/bls",
@@ -27328,6 +27752,7 @@
     "cardano-foundation/cardano-ignite",
     "cardano-foundation/cardano-learn-and-hack",
     "cardano-foundation/cardano-ledger-read",
+    "cardano-foundation/cardano-leveling-book",
     "cardano-foundation/cardano-mobile-connect-demo",
     "cardano-foundation/cardano-mpfs-cage",
     "cardano-foundation/cardano-mpfs-onchain",
@@ -27339,6 +27764,7 @@
     "cardano-foundation/cardano-rosetta",
     "cardano-foundation/cardano-rosetta-java",
     "cardano-foundation/cardano-store-poc-hoodies",
+    "cardano-foundation/cardano-technical-workshop",
     "cardano-foundation/cardano-templates",
     "cardano-foundation/cardano-token-registry",
     "cardano-foundation/cardano-tool-compass",
@@ -27426,6 +27852,7 @@
     "cardano-foundation/cf-token-metadata-registry",
     "cardano-foundation/cf-token-metadata-registry-status",
     "cardano-foundation/cf-tokens-cip26",
+    "cardano-foundation/cf-whitepaper-builder",
     "cardano-foundation/chain-libs",
     "cardano-foundation/cip-170-attestation-frontend",
     "cardano-foundation/cip113-programmable-tokens",
